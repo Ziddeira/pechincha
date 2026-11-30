@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T03:59:57.330Z",
+  "atualizado": "2026-11-30T15:12:41.221Z",
   "itens": [
     {
       "id": "detroit-become-human",
@@ -23,25 +23,25 @@
       "desconto": 90
     },
     {
-      "id": "it-takes-two",
-      "titulo": "It Takes Two",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
-      "appid": 1426210,
+      "id": "final-fantasy-vii-rebirth",
+      "titulo": "FINAL FANTASY VII REBIRTH",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
+      "appid": 2909400,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 199,
-          "por": 39.8,
-          "url": "https://store.steampowered.com/app/1426210/?cc=br"
+          "de": 219.9,
+          "por": 32.98,
+          "url": "https://store.steampowered.com/app/2909400/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 199,
-        "por": 39.8,
-        "url": "https://store.steampowered.com/app/1426210/?cc=br"
+        "de": 219.9,
+        "por": 32.98,
+        "url": "https://store.steampowered.com/app/2909400/?cc=br"
       },
-      "desconto": 80
+      "desconto": 85
     },
     {
       "id": "red-dead-redemption-2",
@@ -65,27 +65,6 @@
       "desconto": 75
     },
     {
-      "id": "silent-hill-f",
-      "titulo": "SILENT HILL f",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-      "appid": 2947440,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 349.9,
-          "por": 97.97,
-          "url": "https://store.steampowered.com/app/2947440/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 349.9,
-        "por": 97.97,
-        "url": "https://store.steampowered.com/app/2947440/?cc=br"
-      },
-      "desconto": 72
-    },
-    {
       "id": "cyberpunk-2077",
       "titulo": "Cyberpunk 2077",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
@@ -105,27 +84,6 @@
         "url": "https://store.steampowered.com/app/1091500/?cc=br"
       },
       "desconto": 70
-    },
-    {
-      "id": "god-of-war",
-      "titulo": "God of War",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
-      "appid": 1593500,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 199.9,
-          "por": 79.96,
-          "url": "https://store.steampowered.com/app/1593500/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 199.9,
-        "por": 79.96,
-        "url": "https://store.steampowered.com/app/1593500/?cc=br"
-      },
-      "desconto": 60
     },
     {
       "id": "marvel-s-spider-man-remastered",
@@ -149,6 +107,27 @@
       "desconto": 60
     },
     {
+      "id": "god-of-war",
+      "titulo": "God of War",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
+      "appid": 1593500,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 199.9,
+          "por": 79.96,
+          "url": "https://store.steampowered.com/app/1593500/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 199.9,
+        "por": 79.96,
+        "url": "https://store.steampowered.com/app/1593500/?cc=br"
+      },
+      "desconto": 60
+    },
+    {
       "id": "grand-theft-auto-v-enhanced",
       "titulo": "Grand Theft Auto V Enhanced",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -168,6 +147,27 @@
         "url": "https://store.steampowered.com/app/3240220/?cc=br"
       },
       "desconto": 56
+    },
+    {
+      "id": "ghost-of-tsushima-director-s-cut",
+      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+      "appid": 2215430,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 249.9,
+          "por": 124.95,
+          "url": "https://store.steampowered.com/app/2215430/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 249.9,
+        "por": 124.95,
+        "url": "https://store.steampowered.com/app/2215430/?cc=br"
+      },
+      "desconto": 50
     },
     {
       "id": "cyberpunk-2077-phantom-liberty",
