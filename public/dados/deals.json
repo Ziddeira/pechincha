@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01T05:59:59.859Z",
+  "atualizado": "2026-12-02T02:03:18.800Z",
   "itens": [
     {
       "id": "final-fantasy-vii-rebirth",
@@ -21,6 +21,27 @@
         "url": "https://store.steampowered.com/app/2909400/?cc=br"
       },
       "desconto": 85
+    },
+    {
+      "id": "final-fantasy-vii-remake-intergrade",
+      "titulo": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1789446715",
+      "appid": 1462040,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 174.9,
+          "por": 31.48,
+          "url": "https://store.steampowered.com/app/1462040/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 174.9,
+        "por": 31.48,
+        "url": "https://store.steampowered.com/app/1462040/?cc=br"
+      },
+      "desconto": 82
     },
     {
       "id": "it-takes-two",
@@ -107,46 +128,25 @@
       "desconto": 70
     },
     {
-      "id": "god-of-war",
-      "titulo": "God of War",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
-      "appid": 1593500,
+      "id": "sea-of-thieves-2026-edition",
+      "titulo": "Sea of Thieves: 2026 Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+      "appid": 1172620,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 199.9,
-          "por": 79.96,
-          "url": "https://store.steampowered.com/app/1593500/?cc=br"
+          "de": 109.99,
+          "por": 38.49,
+          "url": "https://store.steampowered.com/app/1172620/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 199.9,
-        "por": 79.96,
-        "url": "https://store.steampowered.com/app/1593500/?cc=br"
+        "de": 109.99,
+        "por": 38.49,
+        "url": "https://store.steampowered.com/app/1172620/?cc=br"
       },
-      "desconto": 60
-    },
-    {
-      "id": "marvel-s-spider-man-remastered",
-      "titulo": "Marvel’s Spider-Man Remastered",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
-      "appid": 1817070,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 249.9,
-          "por": 99.96,
-          "url": "https://store.steampowered.com/app/1817070/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 249.9,
-        "por": 99.96,
-        "url": "https://store.steampowered.com/app/1817070/?cc=br"
-      },
-      "desconto": 60
+      "desconto": 65
     },
     {
       "id": "grand-theft-auto-v-enhanced",
@@ -170,27 +170,6 @@
       "desconto": 56
     },
     {
-      "id": "ghost-of-tsushima-director-s-cut",
-      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-      "appid": 2215430,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 249.9,
-          "por": 124.95,
-          "url": "https://store.steampowered.com/app/2215430/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 249.9,
-        "por": 124.95,
-        "url": "https://store.steampowered.com/app/2215430/?cc=br"
-      },
-      "desconto": 50
-    },
-    {
       "id": "cyberpunk-2077-phantom-liberty",
       "titulo": "Cyberpunk 2077: Phantom Liberty",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
@@ -210,6 +189,27 @@
         "url": "https://store.steampowered.com/app/2138330/?cc=br"
       },
       "desconto": 40
+    },
+    {
+      "id": "warhammer-40-000-dawn-of-war-iv-commander-edition",
+      "titulo": "Warhammer 40,000: Dawn of War IV Commander Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1624417/29c373e1dcc0ec591418f6c1cfad12626da6bfcb/header_ratio.jpg?t=1796036390",
+      "appid": 1624417,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 449,
+          "por": 404.1,
+          "url": "https://store.steampowered.com/app/1624417/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 449,
+        "por": 404.1,
+        "url": "https://store.steampowered.com/app/1624417/?cc=br"
+      },
+      "desconto": 10
     }
   ]
 }
