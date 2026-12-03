@@ -1,48 +1,6 @@
 {
-  "atualizado": "2026-12-02T02:03:18.800Z",
+  "atualizado": "2026-12-03T00:55:18.108Z",
   "itens": [
-    {
-      "id": "final-fantasy-vii-rebirth",
-      "titulo": "FINAL FANTASY VII REBIRTH",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
-      "appid": 2909400,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 219.9,
-          "por": 32.98,
-          "url": "https://store.steampowered.com/app/2909400/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 219.9,
-        "por": 32.98,
-        "url": "https://store.steampowered.com/app/2909400/?cc=br"
-      },
-      "desconto": 85
-    },
-    {
-      "id": "final-fantasy-vii-remake-intergrade",
-      "titulo": "FINAL FANTASY VII REMAKE INTERGRADE",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1789446715",
-      "appid": 1462040,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 174.9,
-          "por": 31.48,
-          "url": "https://store.steampowered.com/app/1462040/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 174.9,
-        "por": 31.48,
-        "url": "https://store.steampowered.com/app/1462040/?cc=br"
-      },
-      "desconto": 82
-    },
     {
       "id": "it-takes-two",
       "titulo": "It Takes Two",
@@ -82,6 +40,27 @@
         "de": 299.9,
         "por": 74.97,
         "url": "https://store.steampowered.com/app/1174180/?cc=br"
+      },
+      "desconto": 75
+    },
+    {
+      "id": "warhammer-40-000-space-marine-2",
+      "titulo": "Warhammer 40,000: Space Marine 2",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/8ae6d86d7fdb845009a21559eecbed3369fc5140/header_alt_assets_15.jpg?t=1795711428",
+      "appid": 2183900,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 199.9,
+          "por": 49.97,
+          "url": "https://store.steampowered.com/app/2183900/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 199.9,
+        "por": 49.97,
+        "url": "https://store.steampowered.com/app/2183900/?cc=br"
       },
       "desconto": 75
     },
@@ -128,27 +107,6 @@
       "desconto": 70
     },
     {
-      "id": "sea-of-thieves-2026-edition",
-      "titulo": "Sea of Thieves: 2026 Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
-      "appid": 1172620,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 109.99,
-          "por": 38.49,
-          "url": "https://store.steampowered.com/app/1172620/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 109.99,
-        "por": 38.49,
-        "url": "https://store.steampowered.com/app/1172620/?cc=br"
-      },
-      "desconto": 65
-    },
-    {
       "id": "grand-theft-auto-v-enhanced",
       "titulo": "Grand Theft Auto V Enhanced",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -168,6 +126,27 @@
         "url": "https://store.steampowered.com/app/3240220/?cc=br"
       },
       "desconto": 56
+    },
+    {
+      "id": "arc-raiders",
+      "titulo": "ARC Raiders",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
+      "appid": 1808500,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 169,
+          "por": 84.5,
+          "url": "https://store.steampowered.com/app/1808500/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 169,
+        "por": 84.5,
+        "url": "https://store.steampowered.com/app/1808500/?cc=br"
+      },
+      "desconto": 50
     },
     {
       "id": "cyberpunk-2077-phantom-liberty",
@@ -191,23 +170,44 @@
       "desconto": 40
     },
     {
-      "id": "warhammer-40-000-dawn-of-war-iv-commander-edition",
-      "titulo": "Warhammer 40,000: Dawn of War IV Commander Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1624417/29c373e1dcc0ec591418f6c1cfad12626da6bfcb/header_ratio.jpg?t=1796036390",
-      "appid": 1624417,
+      "id": "forza-horizon-6",
+      "titulo": "Forza Horizon 6",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/dc8c726b556e7721c4307e6734a7a573adc1c0e0/header_alt_assets_6.jpg?t=1796237970",
+      "appid": 2483190,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 449,
-          "por": 404.1,
-          "url": "https://store.steampowered.com/app/1624417/?cc=br"
+          "de": 299,
+          "por": 224.25,
+          "url": "https://store.steampowered.com/app/2483190/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 449,
-        "por": 404.1,
-        "url": "https://store.steampowered.com/app/1624417/?cc=br"
+        "de": 299,
+        "por": 224.25,
+        "url": "https://store.steampowered.com/app/2483190/?cc=br"
+      },
+      "desconto": 25
+    },
+    {
+      "id": "warhammer-40-000-dawn-of-war-iv",
+      "titulo": "Warhammer 40,000: Dawn of War IV",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796146711",
+      "appid": 2272360,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 298,
+          "por": 268.2,
+          "url": "https://store.steampowered.com/app/2272360/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 298,
+        "por": 268.2,
+        "url": "https://store.steampowered.com/app/2272360/?cc=br"
       },
       "desconto": 10
     }
