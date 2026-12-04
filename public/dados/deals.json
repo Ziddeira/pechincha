@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04T13:40:10.407Z",
+  "atualizado": "2026-12-04T21:52:32.746Z",
   "itens": [
     {
       "id": "red-dead-redemption-2",
@@ -40,27 +40,6 @@
         "de": 169,
         "por": 42.25,
         "url": "https://store.steampowered.com/app/2050650/?cc=br"
-      },
-      "desconto": 75
-    },
-    {
-      "id": "warhammer-40-000-space-marine-2",
-      "titulo": "Warhammer 40,000: Space Marine 2",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/8ae6d86d7fdb845009a21559eecbed3369fc5140/header_alt_assets_15.jpg?t=1796377677",
-      "appid": 2183900,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 199.9,
-          "por": 49.97,
-          "url": "https://store.steampowered.com/app/2183900/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 199.9,
-        "por": 49.97,
-        "url": "https://store.steampowered.com/app/2183900/?cc=br"
       },
       "desconto": 75
     },
@@ -210,6 +189,27 @@
         "url": "https://store.steampowered.com/app/3357650/?cc=br"
       },
       "desconto": 34
+    },
+    {
+      "id": "dirt-town",
+      "titulo": "Dirt Town",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "appid": 5275590,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 79.99,
+          "por": 63.99,
+          "url": "https://store.steampowered.com/app/5275590/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 79.99,
+        "por": 63.99,
+        "url": "https://store.steampowered.com/app/5275590/?cc=br"
+      },
+      "desconto": 20
     }
   ]
 }
