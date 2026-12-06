@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-05T21:10:49.808Z",
+  "atualizado": "2026-12-06T02:36:15.490Z",
   "itens": [
     {
       "id": "red-dead-redemption-2",
@@ -86,27 +86,6 @@
       "desconto": 70
     },
     {
-      "id": "silent-hill-2-silent-hill-f-standard-dual-pack",
-      "titulo": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-      "appid": 1412913,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 534.9,
-          "por": 187.21,
-          "url": "https://store.steampowered.com/app/1412913/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 534.9,
-        "por": 187.21,
-        "url": "https://store.steampowered.com/app/1412913/?cc=br"
-      },
-      "desconto": 65
-    },
-    {
       "id": "grand-theft-auto-v-enhanced",
       "titulo": "Grand Theft Auto V Enhanced",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -189,6 +168,27 @@
         "url": "https://store.steampowered.com/app/2138330/?cc=br"
       },
       "desconto": 40
+    },
+    {
+      "id": "pragmata",
+      "titulo": "PRAGMATA",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "appid": 3357650,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 259,
+          "por": 170.94,
+          "url": "https://store.steampowered.com/app/3357650/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 259,
+        "por": 170.94,
+        "url": "https://store.steampowered.com/app/3357650/?cc=br"
+      },
+      "desconto": 34
     },
     {
       "id": "dirt-town",
