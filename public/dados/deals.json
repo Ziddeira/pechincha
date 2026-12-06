@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06T11:32:42.947Z",
+  "atualizado": "2026-12-06T20:02:00.291Z",
   "itens": [
     {
       "id": "red-dead-redemption-2",
@@ -19,27 +19,6 @@
         "de": 299.9,
         "por": 74.97,
         "url": "https://store.steampowered.com/app/1174180/?cc=br"
-      },
-      "desconto": 75
-    },
-    {
-      "id": "resident-evil-4",
-      "titulo": "Resident Evil 4",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
-      "appid": 2050650,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 169,
-          "por": 42.25,
-          "url": "https://store.steampowered.com/app/2050650/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 169,
-        "por": 42.25,
-        "url": "https://store.steampowered.com/app/2050650/?cc=br"
       },
       "desconto": 75
     },
@@ -107,6 +86,27 @@
       "desconto": 56
     },
     {
+      "id": "dayz",
+      "titulo": "DayZ",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
+      "appid": 221100,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 169,
+          "por": 76.05,
+          "url": "https://store.steampowered.com/app/221100/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 169,
+        "por": 76.05,
+        "url": "https://store.steampowered.com/app/221100/?cc=br"
+      },
+      "desconto": 55
+    },
+    {
       "id": "007-first-light",
       "titulo": "007 First Light",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
@@ -170,25 +170,25 @@
       "desconto": 40
     },
     {
-      "id": "pragmata",
-      "titulo": "PRAGMATA",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-      "appid": 3357650,
+      "id": "split-fiction",
+      "titulo": "Split Fiction",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
+      "appid": 2001120,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 259,
-          "por": 170.94,
-          "url": "https://store.steampowered.com/app/3357650/?cc=br"
+          "de": 199,
+          "por": 119.4,
+          "url": "https://store.steampowered.com/app/2001120/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 259,
-        "por": 170.94,
-        "url": "https://store.steampowered.com/app/3357650/?cc=br"
+        "de": 199,
+        "por": 119.4,
+        "url": "https://store.steampowered.com/app/2001120/?cc=br"
       },
-      "desconto": 34
+      "desconto": 40
     },
     {
       "id": "dirt-town",
