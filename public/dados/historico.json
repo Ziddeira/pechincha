@@ -54,6 +54,11 @@
       "por": 98.95,
       "loja": "steam",
       "em": "2026-11-24T00:12:58.485Z"
+    },
+    {
+      "por": 74.95,
+      "loja": "steam",
+      "em": "2026-12-08T00:41:22.928Z"
     }
   ],
   "ready-or-not": [
@@ -89,6 +94,11 @@
       "por": 124.75,
       "loja": "steam",
       "em": "2026-09-10T21:40:32.958Z"
+    },
+    {
+      "por": 99.8,
+      "loja": "steam",
+      "em": "2026-12-08T00:41:22.928Z"
     }
   ],
   "diablo-ii-resurrected-edicao-infernal": [
@@ -635,6 +645,11 @@
       "por": 56.27,
       "loja": "steam",
       "em": "2026-10-04T04:27:14.835Z"
+    },
+    {
+      "por": 50.39,
+      "loja": "steam",
+      "em": "2026-12-08T00:41:22.928Z"
     }
   ],
   "arc-raiders": [
@@ -1425,6 +1440,20 @@
       "por": 63.99,
       "loja": "steam",
       "em": "2026-12-04T21:52:32.747Z"
+    }
+  ],
+  "hollow-knight": [
+    {
+      "por": 23.49,
+      "loja": "steam",
+      "em": "2026-12-08T00:41:22.928Z"
+    }
+  ],
+  "hollow-knight-silksong": [
+    {
+      "por": 44.99,
+      "loja": "steam",
+      "em": "2026-12-08T00:41:22.928Z"
     }
   ]
 }
