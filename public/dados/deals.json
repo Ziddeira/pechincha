@@ -1,26 +1,47 @@
 {
-  "atualizado": "2026-12-09T07:49:39.531Z",
+  "atualizado": "2026-12-09T23:12:03.665Z",
   "itens": [
     {
-      "id": "silent-hill-f",
-      "titulo": "SILENT HILL f",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-      "appid": 2947440,
+      "id": "dying-light-2-reloaded-edition",
+      "titulo": "Dying Light 2: Reloaded Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
+      "appid": 129576,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 349.9,
-          "por": 97.97,
-          "url": "https://store.steampowered.com/app/2947440/?cc=br"
+          "de": 249,
+          "por": 24.9,
+          "url": "https://store.steampowered.com/app/129576/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 349.9,
-        "por": 97.97,
-        "url": "https://store.steampowered.com/app/2947440/?cc=br"
+        "de": 249,
+        "por": 24.9,
+        "url": "https://store.steampowered.com/app/129576/?cc=br"
       },
-      "desconto": 72
+      "desconto": 90
+    },
+    {
+      "id": "dying-light-2-stay-human-digital-extras-edition",
+      "titulo": "Dying Light 2: Stay Human Digital Extras Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/25c3428214b800e5bd8df0194b94a0dbb449551d/header_ratio.jpg?t=1738590604",
+      "appid": 1150220,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 290,
+          "por": 29,
+          "url": "https://store.steampowered.com/app/1150220/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 290,
+        "por": 29,
+        "url": "https://store.steampowered.com/app/1150220/?cc=br"
+      },
+      "desconto": 90
     },
     {
       "id": "cyberpunk-2077",
@@ -42,27 +63,6 @@
         "url": "https://store.steampowered.com/app/1091500/?cc=br"
       },
       "desconto": 70
-    },
-    {
-      "id": "silent-hill-2-silent-hill-f-standard-dual-pack",
-      "titulo": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-      "appid": 1412913,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 534.9,
-          "por": 187.21,
-          "url": "https://store.steampowered.com/app/1412913/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 534.9,
-        "por": 187.21,
-        "url": "https://store.steampowered.com/app/1412913/?cc=br"
-      },
-      "desconto": 65
     },
     {
       "id": "red-dead-redemption",
@@ -170,27 +170,6 @@
       "desconto": 40
     },
     {
-      "id": "cyberpunk-2077-phantom-liberty",
-      "titulo": "Cyberpunk 2077: Phantom Liberty",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
-      "appid": 2138330,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 99.99,
-          "por": 59.99,
-          "url": "https://store.steampowered.com/app/2138330/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 99.99,
-        "por": 59.99,
-        "url": "https://store.steampowered.com/app/2138330/?cc=br"
-      },
-      "desconto": 40
-    },
-    {
       "id": "hollow-knight-silksong",
       "titulo": "Hollow Knight: Silksong",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
@@ -210,6 +189,27 @@
         "url": "https://store.steampowered.com/app/1030300/?cc=br"
       },
       "desconto": 25
+    },
+    {
+      "id": "dirt-town",
+      "titulo": "Dirt Town",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "appid": 5275590,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 79.99,
+          "por": 63.99,
+          "url": "https://store.steampowered.com/app/5275590/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 79.99,
+        "por": 63.99,
+        "url": "https://store.steampowered.com/app/5275590/?cc=br"
+      },
+      "desconto": 20
     }
   ]
 }
