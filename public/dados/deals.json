@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08T23:17:22.651Z",
+  "atualizado": "2026-12-09T07:49:39.531Z",
   "itens": [
     {
       "id": "silent-hill-f",
@@ -42,6 +42,27 @@
         "url": "https://store.steampowered.com/app/1091500/?cc=br"
       },
       "desconto": 70
+    },
+    {
+      "id": "silent-hill-2-silent-hill-f-standard-dual-pack",
+      "titulo": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
+      "appid": 1412913,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 534.9,
+          "por": 187.21,
+          "url": "https://store.steampowered.com/app/1412913/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 534.9,
+        "por": 187.21,
+        "url": "https://store.steampowered.com/app/1412913/?cc=br"
+      },
+      "desconto": 65
     },
     {
       "id": "red-dead-redemption",
@@ -189,27 +210,6 @@
         "url": "https://store.steampowered.com/app/1030300/?cc=br"
       },
       "desconto": 25
-    },
-    {
-      "id": "dirt-town",
-      "titulo": "Dirt Town",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "appid": 5275590,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 79.99,
-          "por": 63.99,
-          "url": "https://store.steampowered.com/app/5275590/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 79.99,
-        "por": 63.99,
-        "url": "https://store.steampowered.com/app/5275590/?cc=br"
-      },
-      "desconto": 20
     }
   ]
 }
