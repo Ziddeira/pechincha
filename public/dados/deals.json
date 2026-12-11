@@ -1,6 +1,27 @@
 {
-  "atualizado": "2026-12-10T11:27:02.204Z",
+  "atualizado": "2026-12-11T04:38:50.601Z",
   "itens": [
+    {
+      "id": "spyro-reignited-trilogy",
+      "titulo": "Spyro™ Reignited Trilogy",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1781038162",
+      "appid": 996580,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 219.9,
+          "por": 21.99,
+          "url": "https://store.steampowered.com/app/996580/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 219.9,
+        "por": 21.99,
+        "url": "https://store.steampowered.com/app/996580/?cc=br"
+      },
+      "desconto": 90
+    },
     {
       "id": "dying-light-2-reloaded-edition",
       "titulo": "Dying Light 2: Reloaded Edition",
@@ -23,67 +44,46 @@
       "desconto": 90
     },
     {
-      "id": "dying-light-2-stay-human-digital-extras-edition",
-      "titulo": "Dying Light 2: Stay Human Digital Extras Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/25c3428214b800e5bd8df0194b94a0dbb449551d/header_ratio.jpg?t=1738590604",
-      "appid": 1150220,
+      "id": "astroneer",
+      "titulo": "ASTRONEER",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+      "appid": 361420,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 290,
-          "por": 29,
-          "url": "https://store.steampowered.com/app/1150220/?cc=br"
+          "de": 88.99,
+          "por": 8.89,
+          "url": "https://store.steampowered.com/app/361420/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 290,
-        "por": 29,
-        "url": "https://store.steampowered.com/app/1150220/?cc=br"
+        "de": 88.99,
+        "por": 8.89,
+        "url": "https://store.steampowered.com/app/361420/?cc=br"
       },
       "desconto": 90
     },
     {
-      "id": "cyberpunk-2077",
-      "titulo": "Cyberpunk 2077",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-      "appid": 1091500,
+      "id": "assassin-s-creed-valhalla",
+      "titulo": "Assassin's Creed Valhalla",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
+      "appid": 2208920,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 199.9,
-          "por": 59.97,
-          "url": "https://store.steampowered.com/app/1091500/?cc=br"
+          "de": 199.99,
+          "por": 19.99,
+          "url": "https://store.steampowered.com/app/2208920/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 199.9,
-        "por": 59.97,
-        "url": "https://store.steampowered.com/app/1091500/?cc=br"
+        "de": 199.99,
+        "por": 19.99,
+        "url": "https://store.steampowered.com/app/2208920/?cc=br"
       },
-      "desconto": 70
-    },
-    {
-      "id": "red-dead-redemption",
-      "titulo": "Red Dead Redemption",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
-      "appid": 2668510,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 249.5,
-          "por": 99.8,
-          "url": "https://store.steampowered.com/app/2668510/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 249.5,
-        "por": 99.8,
-        "url": "https://store.steampowered.com/app/2668510/?cc=br"
-      },
-      "desconto": 60
+      "desconto": 90
     },
     {
       "id": "grand-theft-auto-v-enhanced",
@@ -107,23 +107,44 @@
       "desconto": 50
     },
     {
-      "id": "hollow-knight",
-      "titulo": "Hollow Knight",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
-      "appid": 367520,
+      "id": "armored-core-vi-fires-of-rubicon",
+      "titulo": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+      "appid": 1888160,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 46.99,
-          "por": 23.49,
-          "url": "https://store.steampowered.com/app/367520/?cc=br"
+          "de": 257.9,
+          "por": 128.95,
+          "url": "https://store.steampowered.com/app/1888160/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 46.99,
-        "por": 23.49,
-        "url": "https://store.steampowered.com/app/367520/?cc=br"
+        "de": 257.9,
+        "por": 128.95,
+        "url": "https://store.steampowered.com/app/1888160/?cc=br"
+      },
+      "desconto": 50
+    },
+    {
+      "id": "007-first-light",
+      "titulo": "007 First Light",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+      "appid": 3768760,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 339.9,
+          "por": 169.95,
+          "url": "https://store.steampowered.com/app/3768760/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 339.9,
+        "por": 169.95,
+        "url": "https://store.steampowered.com/app/3768760/?cc=br"
       },
       "desconto": 50
     },
@@ -149,25 +170,25 @@
       "desconto": 43
     },
     {
-      "id": "project-zomboid",
-      "titulo": "Project Zomboid",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "appid": 108600,
+      "id": "witchfire",
+      "titulo": "Witchfire",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796952743",
+      "appid": 3156770,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 83.99,
-          "por": 50.39,
-          "url": "https://store.steampowered.com/app/108600/?cc=br"
+          "de": 107.99,
+          "por": 75.59,
+          "url": "https://store.steampowered.com/app/3156770/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 83.99,
-        "por": 50.39,
-        "url": "https://store.steampowered.com/app/108600/?cc=br"
+        "de": 107.99,
+        "por": 75.59,
+        "url": "https://store.steampowered.com/app/3156770/?cc=br"
       },
-      "desconto": 40
+      "desconto": 30
     },
     {
       "id": "hollow-knight-silksong",
@@ -189,27 +210,6 @@
         "url": "https://store.steampowered.com/app/1030300/?cc=br"
       },
       "desconto": 25
-    },
-    {
-      "id": "dirt-town",
-      "titulo": "Dirt Town",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "appid": 5275590,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 79.99,
-          "por": 63.99,
-          "url": "https://store.steampowered.com/app/5275590/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 79.99,
-        "por": 63.99,
-        "url": "https://store.steampowered.com/app/5275590/?cc=br"
-      },
-      "desconto": 20
     }
   ]
 }

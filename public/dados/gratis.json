@@ -1,14 +1,14 @@
 {
-  "atualizado": "2026-12-10T11:27:02.207Z",
+  "atualizado": "2026-12-11T04:38:50.604Z",
   "itens": [
     {
-      "id": "strange-antiquities",
-      "titulo": "Strange Antiquities",
+      "id": "skull-and-bones-deluxe-edition",
+      "titulo": "Skull and Bones Deluxe Edition",
       "loja": "epic",
-      "de": 46.99,
-      "capa": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-      "url": "https://store.epicgames.com/pt-BR/p/strange-antiquities-e37660",
-      "acaba": "2026-12-10T16:00:00.000Z"
+      "de": 0,
+      "capa": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+      "url": "https://store.epicgames.com/pt-BR/p/skull-and-bones--deluxe-edition",
+      "acaba": "2026-12-17T16:00:00.000Z"
     }
   ]
 }

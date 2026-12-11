@@ -854,6 +854,11 @@
       "por": 149.5,
       "loja": "steam",
       "em": "2026-11-24T00:12:58.485Z"
+    },
+    {
+      "por": 169.95,
+      "loja": "steam",
+      "em": "2026-12-11T04:38:50.602Z"
     }
   ],
   "enshrouded": [
@@ -1466,6 +1471,41 @@
       "por": 29,
       "loja": "steam",
       "em": "2026-12-09T23:12:03.666Z"
+    }
+  ],
+  "spyro-reignited-trilogy": [
+    {
+      "por": 21.99,
+      "loja": "steam",
+      "em": "2026-12-11T04:38:50.602Z"
+    }
+  ],
+  "astroneer": [
+    {
+      "por": 8.89,
+      "loja": "steam",
+      "em": "2026-12-11T04:38:50.602Z"
+    }
+  ],
+  "assassin-s-creed-valhalla": [
+    {
+      "por": 19.99,
+      "loja": "steam",
+      "em": "2026-12-11T04:38:50.602Z"
+    }
+  ],
+  "armored-core-vi-fires-of-rubicon": [
+    {
+      "por": 128.95,
+      "loja": "steam",
+      "em": "2026-12-11T04:38:50.602Z"
+    }
+  ],
+  "witchfire": [
+    {
+      "por": 75.59,
+      "loja": "steam",
+      "em": "2026-12-11T04:38:50.602Z"
     }
   ]
 }
