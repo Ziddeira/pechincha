@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11T04:38:50.601Z",
+  "atualizado": "2026-12-11T21:45:40.695Z",
   "itens": [
     {
       "id": "spyro-reignited-trilogy",
@@ -170,30 +170,30 @@
       "desconto": 43
     },
     {
-      "id": "witchfire",
-      "titulo": "Witchfire",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796952743",
-      "appid": 3156770,
+      "id": "project-zomboid",
+      "titulo": "Project Zomboid",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "appid": 108600,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 107.99,
-          "por": 75.59,
-          "url": "https://store.steampowered.com/app/3156770/?cc=br"
+          "de": 83.99,
+          "por": 50.39,
+          "url": "https://store.steampowered.com/app/108600/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 107.99,
-        "por": 75.59,
-        "url": "https://store.steampowered.com/app/3156770/?cc=br"
+        "de": 83.99,
+        "por": 50.39,
+        "url": "https://store.steampowered.com/app/108600/?cc=br"
       },
-      "desconto": 30
+      "desconto": 40
     },
     {
       "id": "hollow-knight-silksong",
       "titulo": "Hollow Knight: Silksong",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
       "appid": 1030300,
       "ofertas": [
         {
