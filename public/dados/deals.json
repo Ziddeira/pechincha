@@ -1,10 +1,10 @@
 {
-  "atualizado": "2026-12-11T21:45:40.695Z",
+  "atualizado": "2026-12-12T11:44:44.808Z",
   "itens": [
     {
       "id": "spyro-reignited-trilogy",
       "titulo": "Spyro™ Reignited Trilogy",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1781038162",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
       "appid": 996580,
       "ofertas": [
         {
@@ -86,6 +86,27 @@
       "desconto": 90
     },
     {
+      "id": "red-dead-redemption",
+      "titulo": "Red Dead Redemption",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
+      "appid": 2668510,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 249.5,
+          "por": 99.8,
+          "url": "https://store.steampowered.com/app/2668510/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 249.5,
+        "por": 99.8,
+        "url": "https://store.steampowered.com/app/2668510/?cc=br"
+      },
+      "desconto": 60
+    },
+    {
       "id": "grand-theft-auto-v-enhanced",
       "titulo": "Grand Theft Auto V Enhanced",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
@@ -124,27 +145,6 @@
         "de": 257.9,
         "por": 128.95,
         "url": "https://store.steampowered.com/app/1888160/?cc=br"
-      },
-      "desconto": 50
-    },
-    {
-      "id": "007-first-light",
-      "titulo": "007 First Light",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
-      "appid": 3768760,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 339.9,
-          "por": 169.95,
-          "url": "https://store.steampowered.com/app/3768760/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 339.9,
-        "por": 169.95,
-        "url": "https://store.steampowered.com/app/3768760/?cc=br"
       },
       "desconto": 50
     },
