@@ -1,6 +1,27 @@
 {
-  "atualizado": "2026-12-12T11:44:44.808Z",
+  "atualizado": "2026-12-13T04:03:24.963Z",
   "itens": [
+    {
+      "id": "astroneer",
+      "titulo": "ASTRONEER",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+      "appid": 361420,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 88.99,
+          "por": 8.89,
+          "url": "https://store.steampowered.com/app/361420/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 88.99,
+        "por": 8.89,
+        "url": "https://store.steampowered.com/app/361420/?cc=br"
+      },
+      "desconto": 90
+    },
     {
       "id": "spyro-reignited-trilogy",
       "titulo": "Spyro™ Reignited Trilogy",
@@ -40,27 +61,6 @@
         "de": 249,
         "por": 24.9,
         "url": "https://store.steampowered.com/app/129576/?cc=br"
-      },
-      "desconto": 90
-    },
-    {
-      "id": "astroneer",
-      "titulo": "ASTRONEER",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
-      "appid": 361420,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 88.99,
-          "por": 8.89,
-          "url": "https://store.steampowered.com/app/361420/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 88.99,
-        "por": 8.89,
-        "url": "https://store.steampowered.com/app/361420/?cc=br"
       },
       "desconto": 90
     },
@@ -128,23 +128,23 @@
       "desconto": 50
     },
     {
-      "id": "armored-core-vi-fires-of-rubicon",
-      "titulo": "ARMORED CORE™ VI FIRES OF RUBICON™",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-      "appid": 1888160,
+      "id": "007-first-light",
+      "titulo": "007 First Light",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+      "appid": 3768760,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 257.9,
-          "por": 128.95,
-          "url": "https://store.steampowered.com/app/1888160/?cc=br"
+          "de": 339.9,
+          "por": 169.95,
+          "url": "https://store.steampowered.com/app/3768760/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 257.9,
-        "por": 128.95,
-        "url": "https://store.steampowered.com/app/1888160/?cc=br"
+        "de": 339.9,
+        "por": 169.95,
+        "url": "https://store.steampowered.com/app/3768760/?cc=br"
       },
       "desconto": 50
     },
