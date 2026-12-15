@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-14T08:41:18.330Z",
+  "atualizado": "2026-12-15T06:17:57.255Z",
   "itens": [
     {
       "id": "astroneer",
@@ -19,27 +19,6 @@
         "de": 88.99,
         "por": 8.89,
         "url": "https://store.steampowered.com/app/361420/?cc=br"
-      },
-      "desconto": 90
-    },
-    {
-      "id": "spyro-reignited-trilogy",
-      "titulo": "Spyro™ Reignited Trilogy",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-      "appid": 996580,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 219.9,
-          "por": 21.99,
-          "url": "https://store.steampowered.com/app/996580/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 219.9,
-        "por": 21.99,
-        "url": "https://store.steampowered.com/app/996580/?cc=br"
       },
       "desconto": 90
     },
@@ -65,6 +44,48 @@
       "desconto": 90
     },
     {
+      "id": "spyro-reignited-trilogy",
+      "titulo": "Spyro™ Reignited Trilogy",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
+      "appid": 996580,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 219.9,
+          "por": 21.99,
+          "url": "https://store.steampowered.com/app/996580/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 219.9,
+        "por": 21.99,
+        "url": "https://store.steampowered.com/app/996580/?cc=br"
+      },
+      "desconto": 90
+    },
+    {
+      "id": "icarus",
+      "titulo": "ICARUS",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "appid": 1149460,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 109.99,
+          "por": 10.99,
+          "url": "https://store.steampowered.com/app/1149460/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 109.99,
+        "por": 10.99,
+        "url": "https://store.steampowered.com/app/1149460/?cc=br"
+      },
+      "desconto": 90
+    },
+    {
       "id": "assassin-s-creed-valhalla",
       "titulo": "Assassin's Creed Valhalla",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
@@ -84,6 +105,27 @@
         "url": "https://store.steampowered.com/app/2208920/?cc=br"
       },
       "desconto": 90
+    },
+    {
+      "id": "red-dead-redemption",
+      "titulo": "Red Dead Redemption",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
+      "appid": 2668510,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 249.5,
+          "por": 99.8,
+          "url": "https://store.steampowered.com/app/2668510/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 249.5,
+        "por": 99.8,
+        "url": "https://store.steampowered.com/app/2668510/?cc=br"
+      },
+      "desconto": 60
     },
     {
       "id": "grand-theft-auto-v-enhanced",
@@ -128,27 +170,6 @@
       "desconto": 50
     },
     {
-      "id": "hollow-knight",
-      "titulo": "Hollow Knight",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
-      "appid": 367520,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 46.99,
-          "por": 23.49,
-          "url": "https://store.steampowered.com/app/367520/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 46.99,
-        "por": 23.49,
-        "url": "https://store.steampowered.com/app/367520/?cc=br"
-      },
-      "desconto": 50
-    },
-    {
       "id": "resident-evil-requiem",
       "titulo": "Resident Evil Requiem",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
@@ -170,46 +191,25 @@
       "desconto": 43
     },
     {
-      "id": "project-zomboid",
-      "titulo": "Project Zomboid",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "appid": 108600,
+      "id": "palworld",
+      "titulo": "Palworld",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "appid": 1623730,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 83.99,
-          "por": 50.39,
-          "url": "https://store.steampowered.com/app/108600/?cc=br"
+          "de": 88.99,
+          "por": 62.29,
+          "url": "https://store.steampowered.com/app/1623730/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 83.99,
-        "por": 50.39,
-        "url": "https://store.steampowered.com/app/108600/?cc=br"
+        "de": 88.99,
+        "por": 62.29,
+        "url": "https://store.steampowered.com/app/1623730/?cc=br"
       },
-      "desconto": 40
-    },
-    {
-      "id": "hollow-knight-silksong",
-      "titulo": "Hollow Knight: Silksong",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-      "appid": 1030300,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 59.99,
-          "por": 44.99,
-          "url": "https://store.steampowered.com/app/1030300/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 59.99,
-        "por": 44.99,
-        "url": "https://store.steampowered.com/app/1030300/?cc=br"
-      },
-      "desconto": 25
+      "desconto": 30
     }
   ]
 }
