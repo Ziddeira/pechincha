@@ -1,27 +1,6 @@
 {
-  "atualizado": "2026-12-16T02:32:23.600Z",
+  "atualizado": "2026-12-16T14:01:49.163Z",
   "itens": [
-    {
-      "id": "icarus",
-      "titulo": "ICARUS",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
-      "appid": 1149460,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 109.99,
-          "por": 10.99,
-          "url": "https://store.steampowered.com/app/1149460/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 109.99,
-        "por": 10.99,
-        "url": "https://store.steampowered.com/app/1149460/?cc=br"
-      },
-      "desconto": 90
-    },
     {
       "id": "dying-light-2-reloaded-edition",
       "titulo": "Dying Light 2: Reloaded Edition",
@@ -40,6 +19,27 @@
         "de": 249,
         "por": 24.9,
         "url": "https://store.steampowered.com/app/129576/?cc=br"
+      },
+      "desconto": 90
+    },
+    {
+      "id": "icarus",
+      "titulo": "ICARUS",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "appid": 1149460,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 109.99,
+          "por": 10.99,
+          "url": "https://store.steampowered.com/app/1149460/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 109.99,
+        "por": 10.99,
+        "url": "https://store.steampowered.com/app/1149460/?cc=br"
       },
       "desconto": 90
     },
@@ -65,27 +65,6 @@
       "desconto": 90
     },
     {
-      "id": "spyro-reignited-trilogy",
-      "titulo": "Spyro™ Reignited Trilogy",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-      "appid": 996580,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 219.9,
-          "por": 21.99,
-          "url": "https://store.steampowered.com/app/996580/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 219.9,
-        "por": 21.99,
-        "url": "https://store.steampowered.com/app/996580/?cc=br"
-      },
-      "desconto": 90
-    },
-    {
       "id": "assassin-s-creed-valhalla",
       "titulo": "Assassin's Creed Valhalla",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
@@ -103,6 +82,27 @@
         "de": 199.99,
         "por": 19.99,
         "url": "https://store.steampowered.com/app/2208920/?cc=br"
+      },
+      "desconto": 90
+    },
+    {
+      "id": "spyro-reignited-trilogy",
+      "titulo": "Spyro™ Reignited Trilogy",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
+      "appid": 996580,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 219.9,
+          "por": 21.99,
+          "url": "https://store.steampowered.com/app/996580/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 219.9,
+        "por": 21.99,
+        "url": "https://store.steampowered.com/app/996580/?cc=br"
       },
       "desconto": 90
     },
@@ -149,23 +149,23 @@
       "desconto": 50
     },
     {
-      "id": "armored-core-vi-fires-of-rubicon",
-      "titulo": "ARMORED CORE™ VI FIRES OF RUBICON™",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-      "appid": 1888160,
+      "id": "007-first-light",
+      "titulo": "007 First Light",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+      "appid": 3768760,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 257.9,
-          "por": 128.95,
-          "url": "https://store.steampowered.com/app/1888160/?cc=br"
+          "de": 339.9,
+          "por": 169.95,
+          "url": "https://store.steampowered.com/app/3768760/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 257.9,
-        "por": 128.95,
-        "url": "https://store.steampowered.com/app/1888160/?cc=br"
+        "de": 339.9,
+        "por": 169.95,
+        "url": "https://store.steampowered.com/app/3768760/?cc=br"
       },
       "desconto": 50
     },
