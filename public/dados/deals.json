@@ -1,24 +1,24 @@
 {
-  "atualizado": "2026-12-15T06:17:57.255Z",
+  "atualizado": "2026-12-16T02:32:23.600Z",
   "itens": [
     {
-      "id": "astroneer",
-      "titulo": "ASTRONEER",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
-      "appid": 361420,
+      "id": "icarus",
+      "titulo": "ICARUS",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "appid": 1149460,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 88.99,
-          "por": 8.89,
-          "url": "https://store.steampowered.com/app/361420/?cc=br"
+          "de": 109.99,
+          "por": 10.99,
+          "url": "https://store.steampowered.com/app/1149460/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 88.99,
-        "por": 8.89,
-        "url": "https://store.steampowered.com/app/361420/?cc=br"
+        "de": 109.99,
+        "por": 10.99,
+        "url": "https://store.steampowered.com/app/1149460/?cc=br"
       },
       "desconto": 90
     },
@@ -44,6 +44,27 @@
       "desconto": 90
     },
     {
+      "id": "astroneer",
+      "titulo": "ASTRONEER",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+      "appid": 361420,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 88.99,
+          "por": 8.89,
+          "url": "https://store.steampowered.com/app/361420/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 88.99,
+        "por": 8.89,
+        "url": "https://store.steampowered.com/app/361420/?cc=br"
+      },
+      "desconto": 90
+    },
+    {
       "id": "spyro-reignited-trilogy",
       "titulo": "Spyro™ Reignited Trilogy",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
@@ -61,27 +82,6 @@
         "de": 219.9,
         "por": 21.99,
         "url": "https://store.steampowered.com/app/996580/?cc=br"
-      },
-      "desconto": 90
-    },
-    {
-      "id": "icarus",
-      "titulo": "ICARUS",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
-      "appid": 1149460,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 109.99,
-          "por": 10.99,
-          "url": "https://store.steampowered.com/app/1149460/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 109.99,
-        "por": 10.99,
-        "url": "https://store.steampowered.com/app/1149460/?cc=br"
       },
       "desconto": 90
     },
@@ -191,25 +191,25 @@
       "desconto": 43
     },
     {
-      "id": "palworld",
-      "titulo": "Palworld",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
-      "appid": 1623730,
+      "id": "dirt-town",
+      "titulo": "Dirt Town",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "appid": 5275590,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 88.99,
-          "por": 62.29,
-          "url": "https://store.steampowered.com/app/1623730/?cc=br"
+          "de": 79.99,
+          "por": 63.99,
+          "url": "https://store.steampowered.com/app/5275590/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 88.99,
-        "por": 62.29,
-        "url": "https://store.steampowered.com/app/1623730/?cc=br"
+        "de": 79.99,
+        "por": 63.99,
+        "url": "https://store.steampowered.com/app/5275590/?cc=br"
       },
-      "desconto": 30
+      "desconto": 20
     }
   ]
 }
