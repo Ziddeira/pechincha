@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T22:16:45.246Z",
+  "atualizado": "2026-12-17T02:41:29.534Z",
   "itens": [
     {
       "id": "dying-light-2-reloaded-edition",
@@ -107,27 +107,6 @@
       "desconto": 90
     },
     {
-      "id": "dying-light-2-stay-human-digital-extras-edition",
-      "titulo": "Dying Light 2: Stay Human Digital Extras Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/25c3428214b800e5bd8df0194b94a0dbb449551d/header_ratio.jpg?t=1738590604",
-      "appid": 1150220,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 290,
-          "por": 29,
-          "url": "https://store.steampowered.com/app/1150220/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 290,
-        "por": 29,
-        "url": "https://store.steampowered.com/app/1150220/?cc=br"
-      },
-      "desconto": 90
-    },
-    {
       "id": "red-dead-redemption",
       "titulo": "Red Dead Redemption",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
@@ -170,6 +149,27 @@
       "desconto": 50
     },
     {
+      "id": "armored-core-vi-fires-of-rubicon",
+      "titulo": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+      "appid": 1888160,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 257.9,
+          "por": 128.95,
+          "url": "https://store.steampowered.com/app/1888160/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 257.9,
+        "por": 128.95,
+        "url": "https://store.steampowered.com/app/1888160/?cc=br"
+      },
+      "desconto": 50
+    },
+    {
       "id": "resident-evil-requiem",
       "titulo": "Resident Evil Requiem",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
@@ -191,23 +191,23 @@
       "desconto": 43
     },
     {
-      "id": "dirt-town",
-      "titulo": "Dirt Town",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "appid": 5275590,
+      "id": "sakura-no-uta-to-dance-over-the-cherry-blossoms",
+      "titulo": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/a1b16bae84c9daf9edbb37ccd87f1b6fb47a3c0c/header.jpg?t=1797469210",
+      "appid": 4818880,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 79.99,
-          "por": 63.99,
-          "url": "https://store.steampowered.com/app/5275590/?cc=br"
+          "de": 114.99,
+          "por": 91.99,
+          "url": "https://store.steampowered.com/app/4818880/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 79.99,
-        "por": 63.99,
-        "url": "https://store.steampowered.com/app/5275590/?cc=br"
+        "de": 114.99,
+        "por": 91.99,
+        "url": "https://store.steampowered.com/app/4818880/?cc=br"
       },
       "desconto": 20
     }
