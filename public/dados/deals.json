@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17T15:58:14.162Z",
+  "atualizado": "2026-12-17T20:28:02.275Z",
   "itens": [
     {
       "id": "dying-light-2-reloaded-edition",
@@ -23,109 +23,46 @@
       "desconto": 90
     },
     {
-      "id": "icarus",
-      "titulo": "ICARUS",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
-      "appid": 1149460,
+      "id": "red-dead-redemption-2",
+      "titulo": "Red Dead Redemption 2",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+      "appid": 1174180,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 109.99,
-          "por": 10.99,
-          "url": "https://store.steampowered.com/app/1149460/?cc=br"
+          "de": 299.9,
+          "por": 74.97,
+          "url": "https://store.steampowered.com/app/1174180/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 109.99,
-        "por": 10.99,
-        "url": "https://store.steampowered.com/app/1149460/?cc=br"
+        "de": 299.9,
+        "por": 74.97,
+        "url": "https://store.steampowered.com/app/1174180/?cc=br"
       },
-      "desconto": 90
+      "desconto": 75
     },
     {
-      "id": "astroneer",
-      "titulo": "ASTRONEER",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-      "appid": 361420,
+      "id": "cyberpunk-2077",
+      "titulo": "Cyberpunk 2077",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+      "appid": 1091500,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 88.99,
-          "por": 8.89,
-          "url": "https://store.steampowered.com/app/361420/?cc=br"
+          "de": 199.9,
+          "por": 59.97,
+          "url": "https://store.steampowered.com/app/1091500/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 88.99,
-        "por": 8.89,
-        "url": "https://store.steampowered.com/app/361420/?cc=br"
+        "de": 199.9,
+        "por": 59.97,
+        "url": "https://store.steampowered.com/app/1091500/?cc=br"
       },
-      "desconto": 90
-    },
-    {
-      "id": "spyro-reignited-trilogy",
-      "titulo": "Spyro™ Reignited Trilogy",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-      "appid": 996580,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 219.9,
-          "por": 21.99,
-          "url": "https://store.steampowered.com/app/996580/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 219.9,
-        "por": 21.99,
-        "url": "https://store.steampowered.com/app/996580/?cc=br"
-      },
-      "desconto": 90
-    },
-    {
-      "id": "assassin-s-creed-valhalla",
-      "titulo": "Assassin's Creed Valhalla",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
-      "appid": 2208920,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 199.99,
-          "por": 19.99,
-          "url": "https://store.steampowered.com/app/2208920/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 199.99,
-        "por": 19.99,
-        "url": "https://store.steampowered.com/app/2208920/?cc=br"
-      },
-      "desconto": 90
-    },
-    {
-      "id": "dying-light-2-stay-human-digital-extras-edition",
-      "titulo": "Dying Light 2: Stay Human Digital Extras Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/25c3428214b800e5bd8df0194b94a0dbb449551d/header_ratio.jpg?t=1738590604",
-      "appid": 1150220,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 290,
-          "por": 29,
-          "url": "https://store.steampowered.com/app/1150220/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 290,
-        "por": 29,
-        "url": "https://store.steampowered.com/app/1150220/?cc=br"
-      },
-      "desconto": 90
+      "desconto": 70
     },
     {
       "id": "red-dead-redemption",
@@ -159,6 +96,12 @@
           "de": 149.9,
           "por": 74.95,
           "url": "https://store.steampowered.com/app/3240220/?cc=br"
+        },
+        {
+          "loja": "steam",
+          "de": 149.9,
+          "por": 74.95,
+          "url": "https://store.steampowered.com/app/3240220/?cc=br"
         }
       ],
       "melhor": {
@@ -170,23 +113,23 @@
       "desconto": 50
     },
     {
-      "id": "armored-core-vi-fires-of-rubicon",
-      "titulo": "ARMORED CORE™ VI FIRES OF RUBICON™",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-      "appid": 1888160,
+      "id": "sekiro-shadows-die-twice-goty-edition",
+      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "appid": 814380,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 257.9,
-          "por": 128.95,
-          "url": "https://store.steampowered.com/app/1888160/?cc=br"
+          "de": 274,
+          "por": 137,
+          "url": "https://store.steampowered.com/app/814380/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 257.9,
-        "por": 128.95,
-        "url": "https://store.steampowered.com/app/1888160/?cc=br"
+        "de": 274,
+        "por": 137,
+        "url": "https://store.steampowered.com/app/814380/?cc=br"
       },
       "desconto": 50
     },
@@ -210,6 +153,48 @@
         "url": "https://store.steampowered.com/app/3764200/?cc=br"
       },
       "desconto": 43
+    },
+    {
+      "id": "elden-ring",
+      "titulo": "ELDEN RING",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "appid": 1245620,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 274.5,
+          "por": 178.42,
+          "url": "https://store.steampowered.com/app/1245620/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 274.5,
+        "por": 178.42,
+        "url": "https://store.steampowered.com/app/1245620/?cc=br"
+      },
+      "desconto": 35
+    },
+    {
+      "id": "baldur-s-gate-3",
+      "titulo": "Baldur's Gate 3",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+      "appid": 1086940,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 199.99,
+          "por": 129.99,
+          "url": "https://store.steampowered.com/app/1086940/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 199.99,
+        "por": 129.99,
+        "url": "https://store.steampowered.com/app/1086940/?cc=br"
+      },
+      "desconto": 35
     }
   ]
 }
