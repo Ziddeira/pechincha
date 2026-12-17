@@ -1,24 +1,24 @@
 {
-  "atualizado": "2026-12-17T20:28:02.275Z",
+  "atualizado": "2026-12-17T23:48:24.272Z",
   "itens": [
     {
-      "id": "dying-light-2-reloaded-edition",
-      "titulo": "Dying Light 2: Reloaded Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
-      "appid": 129576,
+      "id": "yakuza-kiwami",
+      "titulo": "Yakuza Kiwami",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/07bf98df23eb154febbf878a79ff02b915b6cc43/header.jpg?t=1796997636",
+      "appid": 3717330,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 249,
-          "por": 24.9,
-          "url": "https://store.steampowered.com/app/129576/?cc=br"
+          "de": 90.9,
+          "por": 9.09,
+          "url": "https://store.steampowered.com/app/3717330/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 249,
-        "por": 24.9,
-        "url": "https://store.steampowered.com/app/129576/?cc=br"
+        "de": 90.9,
+        "por": 9.09,
+        "url": "https://store.steampowered.com/app/3717330/?cc=br"
       },
       "desconto": 90
     },
@@ -65,25 +65,25 @@
       "desconto": 70
     },
     {
-      "id": "red-dead-redemption",
-      "titulo": "Red Dead Redemption",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
-      "appid": 2668510,
+      "id": "sekiro-shadows-die-twice-goty-edition",
+      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "appid": 814380,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 249.5,
-          "por": 99.8,
-          "url": "https://store.steampowered.com/app/2668510/?cc=br"
+          "de": 274,
+          "por": 137,
+          "url": "https://store.steampowered.com/app/814380/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 249.5,
-        "por": 99.8,
-        "url": "https://store.steampowered.com/app/2668510/?cc=br"
+        "de": 274,
+        "por": 137,
+        "url": "https://store.steampowered.com/app/814380/?cc=br"
       },
-      "desconto": 60
+      "desconto": 50
     },
     {
       "id": "grand-theft-auto-v-enhanced",
@@ -109,27 +109,6 @@
         "de": 149.9,
         "por": 74.95,
         "url": "https://store.steampowered.com/app/3240220/?cc=br"
-      },
-      "desconto": 50
-    },
-    {
-      "id": "sekiro-shadows-die-twice-goty-edition",
-      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-      "appid": 814380,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 274,
-          "por": 137,
-          "url": "https://store.steampowered.com/app/814380/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 274,
-        "por": 137,
-        "url": "https://store.steampowered.com/app/814380/?cc=br"
       },
       "desconto": 50
     },
@@ -195,6 +174,27 @@
         "url": "https://store.steampowered.com/app/1086940/?cc=br"
       },
       "desconto": 35
+    },
+    {
+      "id": "bodycam",
+      "titulo": "Bodycam",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "appid": 2406770,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 101.99,
+          "por": 76.49,
+          "url": "https://store.steampowered.com/app/2406770/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 101.99,
+        "por": 76.49,
+        "url": "https://store.steampowered.com/app/2406770/?cc=br"
+      },
+      "desconto": 25
     }
   ]
 }
