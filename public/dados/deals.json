@@ -1,6 +1,48 @@
 {
-  "atualizado": "2026-12-18T10:59:05.459Z",
+  "atualizado": "2026-12-18T16:42:18.716Z",
   "itens": [
+    {
+      "id": "yakuza-kiwami",
+      "titulo": "Yakuza Kiwami",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/07bf98df23eb154febbf878a79ff02b915b6cc43/header.jpg?t=1796997636",
+      "appid": 3717330,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 90.9,
+          "por": 9.09,
+          "url": "https://store.steampowered.com/app/3717330/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 90.9,
+        "por": 9.09,
+        "url": "https://store.steampowered.com/app/3717330/?cc=br"
+      },
+      "desconto": 90
+    },
+    {
+      "id": "it-takes-two",
+      "titulo": "It Takes Two",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535",
+      "appid": 1426210,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 199,
+          "por": 39.8,
+          "url": "https://store.steampowered.com/app/1426210/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 199,
+        "por": 39.8,
+        "url": "https://store.steampowered.com/app/1426210/?cc=br"
+      },
+      "desconto": 80
+    },
     {
       "id": "red-dead-redemption-2",
       "titulo": "Red Dead Redemption 2",
@@ -44,37 +86,31 @@
       "desconto": 70
     },
     {
-      "id": "iracing",
-      "titulo": "iRacing",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/header.jpg?t=1797007029",
-      "appid": 266410,
+      "id": "grand-theft-auto-v-enhanced",
+      "titulo": "Grand Theft Auto V Enhanced",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+      "appid": 3240220,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 36.29,
-          "por": 14.51,
-          "url": "https://store.steampowered.com/app/266410/?cc=br"
+          "de": 149.9,
+          "por": 74.95,
+          "url": "https://store.steampowered.com/app/3240220/?cc=br"
         },
         {
           "loja": "steam",
-          "de": 36.29,
-          "por": 14.51,
-          "url": "https://store.steampowered.com/app/266410/?cc=br"
-        },
-        {
-          "loja": "steam",
-          "de": 36.29,
-          "por": 14.51,
-          "url": "https://store.steampowered.com/app/266410/?cc=br"
+          "de": 149.9,
+          "por": 74.95,
+          "url": "https://store.steampowered.com/app/3240220/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 36.29,
-        "por": 14.51,
-        "url": "https://store.steampowered.com/app/266410/?cc=br"
+        "de": 149.9,
+        "por": 74.95,
+        "url": "https://store.steampowered.com/app/3240220/?cc=br"
       },
-      "desconto": 60
+      "desconto": 50
     },
     {
       "id": "sekiro-shadows-die-twice-goty-edition",
@@ -98,46 +134,25 @@
       "desconto": 50
     },
     {
-      "id": "grand-theft-auto-v-enhanced",
-      "titulo": "Grand Theft Auto V Enhanced",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-      "appid": 3240220,
+      "id": "god-of-war-ragnarok",
+      "titulo": "God of War Ragnarök",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+      "appid": 2322010,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 149.9,
-          "por": 74.95,
-          "url": "https://store.steampowered.com/app/3240220/?cc=br"
+          "de": 249.9,
+          "por": 149.94,
+          "url": "https://store.steampowered.com/app/2322010/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 149.9,
-        "por": 74.95,
-        "url": "https://store.steampowered.com/app/3240220/?cc=br"
+        "de": 249.9,
+        "por": 149.94,
+        "url": "https://store.steampowered.com/app/2322010/?cc=br"
       },
-      "desconto": 50
-    },
-    {
-      "id": "resident-evil-requiem",
-      "titulo": "Resident Evil Requiem",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
-      "appid": 3764200,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 299,
-          "por": 170.43,
-          "url": "https://store.steampowered.com/app/3764200/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 299,
-        "por": 170.43,
-        "url": "https://store.steampowered.com/app/3764200/?cc=br"
-      },
-      "desconto": 43
+      "desconto": 40
     },
     {
       "id": "elden-ring",
