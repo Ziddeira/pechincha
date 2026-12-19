@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T16:42:34.138Z",
+  "atualizado": "2026-12-19T20:05:30.553Z",
   "itens": [
     {
       "id": "it-takes-two",
@@ -40,6 +40,27 @@
         "de": 299.9,
         "por": 74.97,
         "url": "https://store.steampowered.com/app/1174180/?cc=br"
+      },
+      "desconto": 75
+    },
+    {
+      "id": "sea-of-thieves-2026-edition",
+      "titulo": "Sea of Thieves: 2026 Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+      "appid": 1172620,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 109.99,
+          "por": 27.49,
+          "url": "https://store.steampowered.com/app/1172620/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 109.99,
+        "por": 27.49,
+        "url": "https://store.steampowered.com/app/1172620/?cc=br"
       },
       "desconto": 75
     },
@@ -113,46 +134,25 @@
       "desconto": 50
     },
     {
-      "id": "ghost-of-tsushima-director-s-cut",
-      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-      "appid": 2215430,
+      "id": "resident-evil-requiem",
+      "titulo": "Resident Evil Requiem",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
+      "appid": 3764200,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 249.9,
-          "por": 124.95,
-          "url": "https://store.steampowered.com/app/2215430/?cc=br"
+          "de": 299,
+          "por": 170.43,
+          "url": "https://store.steampowered.com/app/3764200/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 249.9,
-        "por": 124.95,
-        "url": "https://store.steampowered.com/app/2215430/?cc=br"
+        "de": 299,
+        "por": 170.43,
+        "url": "https://store.steampowered.com/app/3764200/?cc=br"
       },
-      "desconto": 50
-    },
-    {
-      "id": "god-of-war-ragnarok",
-      "titulo": "God of War Ragnarök",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
-      "appid": 2322010,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 249.9,
-          "por": 149.94,
-          "url": "https://store.steampowered.com/app/2322010/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 249.9,
-        "por": 149.94,
-        "url": "https://store.steampowered.com/app/2322010/?cc=br"
-      },
-      "desconto": 40
+      "desconto": 43
     },
     {
       "id": "elden-ring",
