@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T05:37:15.484Z",
+  "atualizado": "2026-12-19T11:39:55.807Z",
   "itens": [
     {
       "id": "it-takes-two",
@@ -113,6 +113,27 @@
       "desconto": 50
     },
     {
+      "id": "ghost-of-tsushima-director-s-cut",
+      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+      "appid": 2215430,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 249.9,
+          "por": 124.95,
+          "url": "https://store.steampowered.com/app/2215430/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 249.9,
+        "por": 124.95,
+        "url": "https://store.steampowered.com/app/2215430/?cc=br"
+      },
+      "desconto": 50
+    },
+    {
       "id": "god-of-war-ragnarok",
       "titulo": "God of War Ragnarök",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
@@ -174,27 +195,6 @@
         "url": "https://store.steampowered.com/app/1086940/?cc=br"
       },
       "desconto": 35
-    },
-    {
-      "id": "black-myth-wukong",
-      "titulo": "Black Myth: Wukong",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
-      "appid": 2358720,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 229.99,
-          "por": 160.99,
-          "url": "https://store.steampowered.com/app/2358720/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 229.99,
-        "por": 160.99,
-        "url": "https://store.steampowered.com/app/2358720/?cc=br"
-      },
-      "desconto": 30
     }
   ]
 }
