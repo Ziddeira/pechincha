@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-20T08:37:45.863Z",
+  "atualizado": "2026-12-20T15:06:53.652Z",
   "itens": [
     {
       "id": "it-takes-two",
@@ -113,25 +113,25 @@
       "desconto": 50
     },
     {
-      "id": "resident-evil-requiem",
-      "titulo": "Resident Evil Requiem",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
-      "appid": 3764200,
+      "id": "ghost-of-tsushima-director-s-cut",
+      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+      "appid": 2215430,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 299,
-          "por": 170.43,
-          "url": "https://store.steampowered.com/app/3764200/?cc=br"
+          "de": 249.9,
+          "por": 124.95,
+          "url": "https://store.steampowered.com/app/2215430/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 299,
-        "por": 170.43,
-        "url": "https://store.steampowered.com/app/3764200/?cc=br"
+        "de": 249.9,
+        "por": 124.95,
+        "url": "https://store.steampowered.com/app/2215430/?cc=br"
       },
-      "desconto": 43
+      "desconto": 50
     },
     {
       "id": "elden-ring",
