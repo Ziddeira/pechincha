@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T23:19:04.865Z",
+  "atualizado": "2026-12-20T02:11:25.452Z",
   "itens": [
     {
       "id": "it-takes-two",
@@ -176,25 +176,25 @@
       "desconto": 35
     },
     {
-      "id": "black-myth-wukong",
-      "titulo": "Black Myth: Wukong",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
-      "appid": 2358720,
+      "id": "bodycam",
+      "titulo": "Bodycam",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "appid": 2406770,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 229.99,
-          "por": 160.99,
-          "url": "https://store.steampowered.com/app/2358720/?cc=br"
+          "de": 101.99,
+          "por": 76.49,
+          "url": "https://store.steampowered.com/app/2406770/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 229.99,
-        "por": 160.99,
-        "url": "https://store.steampowered.com/app/2358720/?cc=br"
+        "de": 101.99,
+        "por": 76.49,
+        "url": "https://store.steampowered.com/app/2406770/?cc=br"
       },
-      "desconto": 30
+      "desconto": 25
     }
   ]
 }
