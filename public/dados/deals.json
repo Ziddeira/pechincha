@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T01:36:10.901Z",
+  "atualizado": "2026-12-23T08:29:11.823Z",
   "itens": [
     {
       "id": "it-takes-two",
@@ -44,27 +44,6 @@
       "desconto": 75
     },
     {
-      "id": "sons-of-the-forest",
-      "titulo": "Sons Of The Forest",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-      "appid": 1326470,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 88.99,
-          "por": 24.02,
-          "url": "https://store.steampowered.com/app/1326470/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 88.99,
-        "por": 24.02,
-        "url": "https://store.steampowered.com/app/1326470/?cc=br"
-      },
-      "desconto": 73
-    },
-    {
       "id": "cyberpunk-2077",
       "titulo": "Cyberpunk 2077",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
@@ -84,27 +63,6 @@
         "url": "https://store.steampowered.com/app/1091500/?cc=br"
       },
       "desconto": 70
-    },
-    {
-      "id": "marvel-s-spider-man-remastered",
-      "titulo": "Marvel’s Spider-Man Remastered",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
-      "appid": 1817070,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 249.9,
-          "por": 99.96,
-          "url": "https://store.steampowered.com/app/1817070/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 249.9,
-        "por": 99.96,
-        "url": "https://store.steampowered.com/app/1817070/?cc=br"
-      },
-      "desconto": 60
     },
     {
       "id": "grand-theft-auto-v-enhanced",
@@ -134,25 +92,67 @@
       "desconto": 50
     },
     {
-      "id": "sekiro-shadows-die-twice-goty-edition",
-      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-      "appid": 814380,
+      "id": "ghost-of-tsushima-director-s-cut",
+      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+      "appid": 2215430,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 274,
-          "por": 137,
-          "url": "https://store.steampowered.com/app/814380/?cc=br"
+          "de": 249.9,
+          "por": 124.95,
+          "url": "https://store.steampowered.com/app/2215430/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 274,
-        "por": 137,
-        "url": "https://store.steampowered.com/app/814380/?cc=br"
+        "de": 249.9,
+        "por": 124.95,
+        "url": "https://store.steampowered.com/app/2215430/?cc=br"
       },
       "desconto": 50
+    },
+    {
+      "id": "resident-evil-requiem",
+      "titulo": "Resident Evil Requiem",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
+      "appid": 3764200,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 299,
+          "por": 170.43,
+          "url": "https://store.steampowered.com/app/3764200/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 299,
+        "por": 170.43,
+        "url": "https://store.steampowered.com/app/3764200/?cc=br"
+      },
+      "desconto": 43
+    },
+    {
+      "id": "stardew-valley",
+      "titulo": "Stardew Valley",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+      "appid": 413150,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 24.99,
+          "por": 14.99,
+          "url": "https://store.steampowered.com/app/413150/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 24.99,
+        "por": 14.99,
+        "url": "https://store.steampowered.com/app/413150/?cc=br"
+      },
+      "desconto": 40
     },
     {
       "id": "elden-ring",
