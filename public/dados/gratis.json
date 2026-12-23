@@ -1,14 +1,14 @@
 {
-  "atualizado": "2026-12-23T15:57:52.659Z",
+  "atualizado": "2026-12-23T21:13:38.957Z",
   "itens": [
     {
-      "id": "dungeon-clawler",
-      "titulo": "Dungeon Clawler",
+      "id": "fortune-seller",
+      "titulo": "Fortune Seller",
       "loja": "epic",
       "de": 0,
-      "capa": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
-      "url": "https://store.epicgames.com/pt-BR/p/dungeon-clawler-e9f16f",
-      "acaba": "2026-12-23T16:00:00.000Z"
+      "capa": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+      "url": "https://store.epicgames.com/pt-BR/p/fortune-seller-218103",
+      "acaba": "2026-12-24T16:00:00.000Z"
     }
   ]
 }
