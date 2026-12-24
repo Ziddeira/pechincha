@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T21:13:38.955Z",
+  "atualizado": "2026-12-24T01:43:07.667Z",
   "itens": [
     {
       "id": "it-takes-two",
@@ -40,6 +40,27 @@
         "de": 299.9,
         "por": 74.97,
         "url": "https://store.steampowered.com/app/1174180/?cc=br"
+      },
+      "desconto": 75
+    },
+    {
+      "id": "sea-of-thieves-2026-edition",
+      "titulo": "Sea of Thieves: 2026 Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+      "appid": 1172620,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 109.99,
+          "por": 27.49,
+          "url": "https://store.steampowered.com/app/1172620/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 109.99,
+        "por": 27.49,
+        "url": "https://store.steampowered.com/app/1172620/?cc=br"
       },
       "desconto": 75
     },
@@ -113,25 +134,25 @@
       "desconto": 50
     },
     {
-      "id": "sekiro-shadows-die-twice-goty-edition",
-      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-      "appid": 814380,
+      "id": "resident-evil-requiem",
+      "titulo": "Resident Evil Requiem",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
+      "appid": 3764200,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 274,
-          "por": 137,
-          "url": "https://store.steampowered.com/app/814380/?cc=br"
+          "de": 299,
+          "por": 170.43,
+          "url": "https://store.steampowered.com/app/3764200/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 274,
-        "por": 137,
-        "url": "https://store.steampowered.com/app/814380/?cc=br"
+        "de": 299,
+        "por": 170.43,
+        "url": "https://store.steampowered.com/app/3764200/?cc=br"
       },
-      "desconto": 50
+      "desconto": 43
     },
     {
       "id": "elden-ring",
@@ -174,27 +195,6 @@
         "url": "https://store.steampowered.com/app/1086940/?cc=br"
       },
       "desconto": 35
-    },
-    {
-      "id": "hollow-knight-silksong",
-      "titulo": "Hollow Knight: Silksong",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
-      "appid": 1030300,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 59.99,
-          "por": 44.99,
-          "url": "https://store.steampowered.com/app/1030300/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 59.99,
-        "por": 44.99,
-        "url": "https://store.steampowered.com/app/1030300/?cc=br"
-      },
-      "desconto": 25
     }
   ]
 }
