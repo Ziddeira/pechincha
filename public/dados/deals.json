@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-24T01:43:07.667Z",
+  "atualizado": "2026-12-24T08:28:07.419Z",
   "itens": [
     {
       "id": "it-takes-two",
@@ -44,27 +44,6 @@
       "desconto": 75
     },
     {
-      "id": "sea-of-thieves-2026-edition",
-      "titulo": "Sea of Thieves: 2026 Edition",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
-      "appid": 1172620,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 109.99,
-          "por": 27.49,
-          "url": "https://store.steampowered.com/app/1172620/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 109.99,
-        "por": 27.49,
-        "url": "https://store.steampowered.com/app/1172620/?cc=br"
-      },
-      "desconto": 75
-    },
-    {
       "id": "cyberpunk-2077",
       "titulo": "Cyberpunk 2077",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
@@ -84,27 +63,6 @@
         "url": "https://store.steampowered.com/app/1091500/?cc=br"
       },
       "desconto": 70
-    },
-    {
-      "id": "marvel-s-spider-man-remastered",
-      "titulo": "Marvel’s Spider-Man Remastered",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
-      "appid": 1817070,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 249.9,
-          "por": 99.96,
-          "url": "https://store.steampowered.com/app/1817070/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 249.9,
-        "por": 99.96,
-        "url": "https://store.steampowered.com/app/1817070/?cc=br"
-      },
-      "desconto": 60
     },
     {
       "id": "grand-theft-auto-v-enhanced",
@@ -136,7 +94,7 @@
     {
       "id": "resident-evil-requiem",
       "titulo": "Resident Evil Requiem",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
       "appid": 3764200,
       "ofertas": [
         {
@@ -195,6 +153,48 @@
         "url": "https://store.steampowered.com/app/1086940/?cc=br"
       },
       "desconto": 35
+    },
+    {
+      "id": "forza-horizon-6",
+      "titulo": "Forza Horizon 6",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+      "appid": 2483190,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 299,
+          "por": 224.25,
+          "url": "https://store.steampowered.com/app/2483190/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 299,
+        "por": 224.25,
+        "url": "https://store.steampowered.com/app/2483190/?cc=br"
+      },
+      "desconto": 25
+    },
+    {
+      "id": "hollow-knight-silksong",
+      "titulo": "Hollow Knight: Silksong",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+      "appid": 1030300,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 59.99,
+          "por": 44.99,
+          "url": "https://store.steampowered.com/app/1030300/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 59.99,
+        "por": 44.99,
+        "url": "https://store.steampowered.com/app/1030300/?cc=br"
+      },
+      "desconto": 25
     }
   ]
 }
