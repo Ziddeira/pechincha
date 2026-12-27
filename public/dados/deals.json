@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-26T23:27:08.022Z",
+  "atualizado": "2026-12-27T02:45:51.384Z",
   "itens": [
     {
       "id": "it-takes-two",
@@ -42,6 +42,27 @@
         "url": "https://store.steampowered.com/app/1174180/?cc=br"
       },
       "desconto": 75
+    },
+    {
+      "id": "sons-of-the-forest",
+      "titulo": "Sons Of The Forest",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+      "appid": 1326470,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 88.99,
+          "por": 24.02,
+          "url": "https://store.steampowered.com/app/1326470/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 88.99,
+        "por": 24.02,
+        "url": "https://store.steampowered.com/app/1326470/?cc=br"
+      },
+      "desconto": 73
     },
     {
       "id": "cyberpunk-2077",
@@ -134,27 +155,6 @@
       "desconto": 43
     },
     {
-      "id": "elden-ring",
-      "titulo": "ELDEN RING",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-      "appid": 1245620,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 274.5,
-          "por": 178.42,
-          "url": "https://store.steampowered.com/app/1245620/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 274.5,
-        "por": 178.42,
-        "url": "https://store.steampowered.com/app/1245620/?cc=br"
-      },
-      "desconto": 35
-    },
-    {
       "id": "baldur-s-gate-3",
       "titulo": "Baldur's Gate 3",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
@@ -176,25 +176,25 @@
       "desconto": 35
     },
     {
-      "id": "forza-horizon-6",
-      "titulo": "Forza Horizon 6",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
-      "appid": 2483190,
+      "id": "elden-ring",
+      "titulo": "ELDEN RING",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "appid": 1245620,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 299,
-          "por": 224.25,
-          "url": "https://store.steampowered.com/app/2483190/?cc=br"
+          "de": 274.5,
+          "por": 178.42,
+          "url": "https://store.steampowered.com/app/1245620/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 299,
-        "por": 224.25,
-        "url": "https://store.steampowered.com/app/2483190/?cc=br"
+        "de": 274.5,
+        "por": 178.42,
+        "url": "https://store.steampowered.com/app/1245620/?cc=br"
       },
-      "desconto": 25
+      "desconto": 35
     }
   ]
 }
