@@ -1,27 +1,6 @@
 {
-  "atualizado": "2026-12-30T07:01:27.038Z",
+  "atualizado": "2026-12-30T15:27:58.276Z",
   "itens": [
-    {
-      "id": "hogwarts-legacy",
-      "titulo": "Hogwarts Legacy",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
-      "appid": 990080,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 249.99,
-          "por": 24.99,
-          "url": "https://store.steampowered.com/app/990080/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 249.99,
-        "por": 24.99,
-        "url": "https://store.steampowered.com/app/990080/?cc=br"
-      },
-      "desconto": 90
-    },
     {
       "id": "it-takes-two",
       "titulo": "It Takes Two",
@@ -63,27 +42,6 @@
         "url": "https://store.steampowered.com/app/1174180/?cc=br"
       },
       "desconto": 75
-    },
-    {
-      "id": "sons-of-the-forest",
-      "titulo": "Sons Of The Forest",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-      "appid": 1326470,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 88.99,
-          "por": 24.02,
-          "url": "https://store.steampowered.com/app/1326470/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 88.99,
-        "por": 24.02,
-        "url": "https://store.steampowered.com/app/1326470/?cc=br"
-      },
-      "desconto": 73
     },
     {
       "id": "cyberpunk-2077",
@@ -153,6 +111,48 @@
         "url": "https://store.steampowered.com/app/3240220/?cc=br"
       },
       "desconto": 50
+    },
+    {
+      "id": "sekiro-shadows-die-twice-goty-edition",
+      "titulo": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "appid": 814380,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 274,
+          "por": 137,
+          "url": "https://store.steampowered.com/app/814380/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 274,
+        "por": 137,
+        "url": "https://store.steampowered.com/app/814380/?cc=br"
+      },
+      "desconto": 50
+    },
+    {
+      "id": "stardew-valley",
+      "titulo": "Stardew Valley",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+      "appid": 413150,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 24.99,
+          "por": 14.99,
+          "url": "https://store.steampowered.com/app/413150/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 24.99,
+        "por": 14.99,
+        "url": "https://store.steampowered.com/app/413150/?cc=br"
+      },
+      "desconto": 40
     },
     {
       "id": "elden-ring",
