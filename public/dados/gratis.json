@@ -1,14 +1,14 @@
 {
-  "atualizado": "2026-12-31T09:45:07.080Z",
+  "atualizado": "2026-12-31T17:45:08.470Z",
   "itens": [
     {
-      "id": "another-crab-s-treasure",
-      "titulo": "Another Crab's Treasure",
+      "id": "payday-3",
+      "titulo": "PAYDAY 3",
       "loja": "epic",
       "de": 0,
-      "capa": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
-      "url": "https://store.epicgames.com/pt-BR/p/another-crabs-treasure-643c46",
-      "acaba": "2026-12-31T16:00:00.000Z"
+      "capa": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
+      "url": "https://store.epicgames.com/pt-BR/p/payday-3",
+      "acaba": "2027-01-07T16:00:00.000Z"
     }
   ]
 }

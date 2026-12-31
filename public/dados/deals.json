@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31T09:45:07.078Z",
+  "atualizado": "2026-12-31T17:45:08.469Z",
   "itens": [
     {
       "id": "hogwarts-legacy",
@@ -134,46 +134,25 @@
       "desconto": 50
     },
     {
-      "id": "resident-evil-requiem",
-      "titulo": "Resident Evil Requiem",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
-      "appid": 3764200,
+      "id": "ghost-of-tsushima-director-s-cut",
+      "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+      "appid": 2215430,
       "ofertas": [
         {
           "loja": "steam",
-          "de": 299,
-          "por": 170.43,
-          "url": "https://store.steampowered.com/app/3764200/?cc=br"
+          "de": 249.9,
+          "por": 124.95,
+          "url": "https://store.steampowered.com/app/2215430/?cc=br"
         }
       ],
       "melhor": {
         "loja": "steam",
-        "de": 299,
-        "por": 170.43,
-        "url": "https://store.steampowered.com/app/3764200/?cc=br"
+        "de": 249.9,
+        "por": 124.95,
+        "url": "https://store.steampowered.com/app/2215430/?cc=br"
       },
-      "desconto": 43
-    },
-    {
-      "id": "baldur-s-gate-3",
-      "titulo": "Baldur's Gate 3",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-      "appid": 1086940,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 199.99,
-          "por": 129.99,
-          "url": "https://store.steampowered.com/app/1086940/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 199.99,
-        "por": 129.99,
-        "url": "https://store.steampowered.com/app/1086940/?cc=br"
-      },
-      "desconto": 35
+      "desconto": 50
     },
     {
       "id": "elden-ring",
@@ -193,6 +172,27 @@
         "de": 274.5,
         "por": 178.42,
         "url": "https://store.steampowered.com/app/1245620/?cc=br"
+      },
+      "desconto": 35
+    },
+    {
+      "id": "baldur-s-gate-3",
+      "titulo": "Baldur's Gate 3",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+      "appid": 1086940,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 199.99,
+          "por": 129.99,
+          "url": "https://store.steampowered.com/app/1086940/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 199.99,
+        "por": 129.99,
+        "url": "https://store.steampowered.com/app/1086940/?cc=br"
       },
       "desconto": 35
     }
