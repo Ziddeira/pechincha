@@ -1,27 +1,6 @@
 {
-  "atualizado": "2026-12-31T17:45:08.469Z",
+  "atualizado": "2026-12-31T23:16:01.050Z",
   "itens": [
-    {
-      "id": "hogwarts-legacy",
-      "titulo": "Hogwarts Legacy",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
-      "appid": 990080,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 249.99,
-          "por": 24.99,
-          "url": "https://store.steampowered.com/app/990080/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 249.99,
-        "por": 24.99,
-        "url": "https://store.steampowered.com/app/990080/?cc=br"
-      },
-      "desconto": 90
-    },
     {
       "id": "it-takes-two",
       "titulo": "It Takes Two",
@@ -153,6 +132,27 @@
         "url": "https://store.steampowered.com/app/2215430/?cc=br"
       },
       "desconto": 50
+    },
+    {
+      "id": "resident-evil-requiem",
+      "titulo": "Resident Evil Requiem",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+      "appid": 3764200,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 299,
+          "por": 170.43,
+          "url": "https://store.steampowered.com/app/3764200/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 299,
+        "por": 170.43,
+        "url": "https://store.steampowered.com/app/3764200/?cc=br"
+      },
+      "desconto": 43
     },
     {
       "id": "elden-ring",
