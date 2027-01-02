@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01T20:17:43.220Z",
+  "atualizado": "2027-01-02T01:28:26.437Z",
   "itens": [
     {
       "id": "hogwarts-legacy",
@@ -65,6 +65,27 @@
       "desconto": 75
     },
     {
+      "id": "sons-of-the-forest",
+      "titulo": "Sons Of The Forest",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+      "appid": 1326470,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 88.99,
+          "por": 24.02,
+          "url": "https://store.steampowered.com/app/1326470/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 88.99,
+        "por": 24.02,
+        "url": "https://store.steampowered.com/app/1326470/?cc=br"
+      },
+      "desconto": 73
+    },
+    {
       "id": "cyberpunk-2077",
       "titulo": "Cyberpunk 2077",
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
@@ -84,6 +105,27 @@
         "url": "https://store.steampowered.com/app/1091500/?cc=br"
       },
       "desconto": 70
+    },
+    {
+      "id": "marvel-s-spider-man-remastered",
+      "titulo": "Marvel’s Spider-Man Remastered",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+      "appid": 1817070,
+      "ofertas": [
+        {
+          "loja": "steam",
+          "de": 249.9,
+          "por": 99.96,
+          "url": "https://store.steampowered.com/app/1817070/?cc=br"
+        }
+      ],
+      "melhor": {
+        "loja": "steam",
+        "de": 249.9,
+        "por": 99.96,
+        "url": "https://store.steampowered.com/app/1817070/?cc=br"
+      },
+      "desconto": 60
     },
     {
       "id": "grand-theft-auto-v-enhanced",
@@ -111,27 +153,6 @@
         "url": "https://store.steampowered.com/app/3240220/?cc=br"
       },
       "desconto": 50
-    },
-    {
-      "id": "resident-evil-requiem",
-      "titulo": "Resident Evil Requiem",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
-      "appid": 3764200,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 299,
-          "por": 170.43,
-          "url": "https://store.steampowered.com/app/3764200/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 299,
-        "por": 170.43,
-        "url": "https://store.steampowered.com/app/3764200/?cc=br"
-      },
-      "desconto": 43
     },
     {
       "id": "elden-ring",
@@ -174,27 +195,6 @@
         "url": "https://store.steampowered.com/app/1086940/?cc=br"
       },
       "desconto": 35
-    },
-    {
-      "id": "project-zomboid",
-      "titulo": "Project Zomboid",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-      "appid": 108600,
-      "ofertas": [
-        {
-          "loja": "steam",
-          "de": 83.99,
-          "por": 56.27,
-          "url": "https://store.steampowered.com/app/108600/?cc=br"
-        }
-      ],
-      "melhor": {
-        "loja": "steam",
-        "de": 83.99,
-        "por": 56.27,
-        "url": "https://store.steampowered.com/app/108600/?cc=br"
-      },
-      "desconto": 33
     }
   ]
 }
